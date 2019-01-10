@@ -24,7 +24,7 @@ kind: Deployment
 metadata: 
   name: cloudscribe
 spec: 
-  replicas: 1
+  replicas: 2
   revisionHistoryLimit: 2
   template: 
     metadata: 
