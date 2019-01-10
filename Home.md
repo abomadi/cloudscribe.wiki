@@ -1,1 +1,1 @@
-Welcome to the cloudscribe wiki!
+how to install cloudscribe / PostgreSql on kube cluster
