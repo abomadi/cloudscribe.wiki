@@ -5,3 +5,4 @@ What is going to be used to deploy the solution
 - PostgreSql 10.6 Alpine version
 
 Now lets setup and deploy PostgreSql
+Next: [Setup and Deploy PostgreSql](https://github.com/abomadi/cloudscribe/wiki/Setup-and-Deploy-PostgreSql)
