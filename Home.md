@@ -1,1 +1,0 @@
-how to install cloudscribe / PostgreSql on kube cluster
