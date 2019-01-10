@@ -118,3 +118,5 @@ spec:
 **kubectl create -f pstgsql-service-nodeport.yaml**
 
 Now we have finished deploying PostgreSql on Kube, let's move to deploy Cloudscribe
+
+Next: [Setup and Deploy Cloudscribe](https://github.com/abomadi/cloudscribe/wiki/Setup-and-Deploy-Cloudscribe)
